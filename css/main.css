@@ -111,6 +111,24 @@ img {
   font-size: 1.4rem;
 }
 
+.project-type {
+  color: #dde6ed;
+  padding: 8px;
+  width: 45%;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.mockup-web {
+  background-color: purple;
+}
+
+.js-web {
+  background-color: yellow;
+  color: #333;
+}
+
 #nav .padding-global {
   padding: 15px 0;
 }
@@ -151,7 +169,7 @@ img {
 }
 
 #header {
-  height: 100vh;
+  min-height: 100vh;
   display: grid;
   grid-template-columns: 1fr;
   align-items: center;
@@ -204,11 +222,12 @@ img {
 }
 
 #featured-projects .projects-container {
-  height: 100vh;
+  height: auto;
+  min-height: fit-content;
 }
 #featured-projects .projects-container .projects {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   grid-auto-rows: 600px;
   gap: 30px;
 }
@@ -224,7 +243,7 @@ img {
   box-shadow: 0px 0px 20px #9db2bf;
 }
 #featured-projects .projects-container .projects .project-box .project-img {
-  max-height: 100%;
+  height: 100%;
   overflow: hidden;
 }
 #featured-projects .projects-container .projects .project-box .project-links {
@@ -239,21 +258,16 @@ img {
 #featured-projects .projects-container .projects .project-box .project-links a:last-of-type {
   color: #dde6ed;
 }
-#featured-projects .projects-container .projects .project-box .project-links .project-type {
-  background-color: purple;
-  color: #dde6ed;
-  padding: 8px;
-  width: 45%;
-  text-align: center;
-  border-radius: 12px;
-  margin-bottom: 15px;
-}
 #featured-projects .projects-container .projects .project-box .project-img,
 #featured-projects .projects-container .projects .project-box .project-links {
   grid-column: 1/2;
   grid-row: 1/2;
 }
 
+#about-me .about-container {
+  height: auto;
+  min-height: fit-content;
+}
 #about-me .about-container .about-work {
   display: grid;
   grid-template-columns: 1fr 1fr;
