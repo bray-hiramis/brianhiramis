@@ -10,7 +10,7 @@ html {
   font-size: 10px;
   line-height: 1.6;
   scroll-behavior: smooth;
-  scroll-padding-top: 10rem;
+  scroll-padding-top: 2rem;
 }
 
 body {
@@ -113,24 +113,6 @@ img {
 
 .small-text {
   font-size: 1.4rem;
-}
-
-.project-type {
-  color: #dde6ed;
-  padding: 8px;
-  width: 45%;
-  text-align: center;
-  border-radius: 12px;
-  margin-bottom: 15px;
-}
-
-.mockup-web {
-  background-color: purple;
-}
-
-.js-web {
-  background-color: yellow;
-  color: #333;
 }
 
 #nav .padding-global {
