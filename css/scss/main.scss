@@ -53,17 +53,17 @@
       grid-template-columns: 1fr 2fr 1fr;
       align-items: center;
       justify-items: center;
-      gap: 30px;
-      margin-top: 8%;
+      gap: 10px;
+      margin-top: 0;
       .hero-middle {
          overflow: hidden;
          img {
             border-radius: 50%;
+            max-width: 500px;
          }
       }
       .hero-right-text {
          text-align: right;
-         font-family: var.$grotesk;
          font-size: 4.2rem;
          font-weight: bolder;
       }

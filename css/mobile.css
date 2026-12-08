@@ -38,9 +38,6 @@
   #nav .nav-links .nav-btn.active {
     display: block;
   }
-  #header {
-    height: 120vh;
-  }
   #header .hero-container {
     grid-template-columns: 1fr;
     text-align: center;
