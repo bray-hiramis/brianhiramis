@@ -165,15 +165,10 @@ img {
   font-size: 1.8rem;
   padding: 15px 35px;
   font-weight: 500;
-  transition: all 0.2s ease;
+  border-bottom: 2px solid transparent;
 }
 #nav .nav-links .nav-btn .nav-link:hover {
-  background-color: #526d82;
-  border-radius: 4px;
-  color: #dde6ed;
-}
-#nav .nav-links .nav-btn .nav-link:active {
-  background-color: #dde6ed;
+  border-bottom: 2px solid #526d82;
 }
 
 #header {
@@ -259,6 +254,17 @@ img {
   height: max-content;
   width: 100%;
   padding: 35px;
+}
+#featured-projects .projects-container .projects .project-box .project-links .project-title {
+  display: flex;
+  align-items: center;
+  color: #dde6ed;
+  font-weight: 600;
+  gap: 10px;
+  font-style: italic;
+}
+#featured-projects .projects-container .projects .project-box .project-links .project-title img {
+  max-width: 30px;
 }
 #featured-projects .projects-container .projects .project-box .project-links a[class*=btn-] {
   margin-bottom: 15px;
