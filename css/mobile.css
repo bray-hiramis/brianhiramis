@@ -1,24 +1,42 @@
 @media screen and (min-width: 300px) and (max-width: 1024px) {
   h2 {
-    text-align: center;
+    text-align: left;
   }
   #nav .padding-global {
     padding: 15px 0;
   }
   #nav .nav-links {
-    grid-template-columns: 1fr;
-    justify-items: center;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
   }
   #nav .nav-links .nav-logo {
     max-width: 150px;
-    margin-bottom: 15px;
+  }
+  #nav .nav-links .hamburger-btn {
+    display: flex;
+    background-color: transparent;
+    border: 1px solid #27374d;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 1.5rem;
+    color: #27374d;
+    cursor: pointer;
+  }
+  #nav .nav-links .hamburger-btn .hamburger-close {
+    display: none;
   }
   #nav .nav-links .nav-btn {
-    justify-content: center;
-    flex-direction: column;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #dde6ed;
   }
-  #nav .nav-links .nav-btn .nav-link {
-    text-align: center;
+  #nav .nav-links .nav-btn.active {
+    display: block;
   }
   #header {
     height: 120vh;
@@ -36,18 +54,16 @@
     text-align: center;
   }
   #skills img {
-    max-width: 60px;
+    max-width: 34px;
+    margin: 10px;
   }
   #skills .skills-container {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    gap: 20px;
-  }
-  #skills .skills-container .skills-boxes {
-    min-height: 350px;
+    grid-template-columns: 1fr;
+    max-width: 100%;
   }
   #skills .skills-container .skills-box {
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
   }
   #featured-projects .projects-container .projects {
     grid-template-columns: repeat(1, 1fr);

@@ -17,7 +17,7 @@
 <strong>Screenshot:</strong>
 | Desktop View | Mobile View |
 | ------------ | ----------- |
-| <img src="./_docs/_screenshots/my-portfolio-desktop-view-v1.1.png" alt="Brian Hiramis Personal Portfolio" width="600"> | <img src="./_docs/_screenshots/my-portfolio-mobile-view-v1.0.png" alt="Brian Hiramis Personal Portfolio" width="150"> |
+| <img src="./_docs/_screenshots/my-portfolio-desktop-view-v1.2.png" alt="Brian Hiramis Personal Portfolio" width="600"> | <img src="./_docs/_screenshots/my-portfolio-mobile-view-v1.1.png" alt="Brian Hiramis Personal Portfolio" width="150"> |
 
 ## Getting Started
 
@@ -38,10 +38,11 @@ cd brianhiramis
 
 - HTML
 - SASS (CSS pre-compiler)
+- JavaScript
 
 ## Future Enhancement
 
-- Add interactivity using JavaScript
+- Add interactivity using JavaScript ✅️
 - Add Dark Mode
 - Rewrite in React
 - Full Stack Portfolio

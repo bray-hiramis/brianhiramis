@@ -24,6 +24,10 @@ h1, h2, h3, h4 {
   margin-bottom: 15px;
 }
 
+h2 {
+  text-align: center;
+}
+
 h1 {
   font-size: clamp(4rem, 2.73vw + 3.13rem, 6.4rem);
 }
@@ -73,6 +77,7 @@ img {
   position: fixed;
   top: 0;
   min-width: 100%;
+  min-height: max-content;
   width: 100%;
   height: auto;
   background-color: #dde6ed;
@@ -147,6 +152,9 @@ img {
 }
 #nav .nav-links .nav-logo .nav-logo-btn {
   font-family: "Syne", sans-serif;
+}
+#nav .nav-links .hamburger-btn {
+  display: none;
 }
 #nav .nav-links .nav-btn {
   display: flex;
@@ -294,6 +302,7 @@ img {
   align-items: center;
 }
 #about-me .about-container .about-hobby .about-hobby-img {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -301,8 +310,15 @@ img {
   gap: 10px;
 }
 #about-me .about-container .about-hobby .about-hobby-img img {
+  aspect-ratio: 1;
   overflow: hidden;
+  border-radius: 50%;
   max-width: 35%;
+}
+#about-me .about-container .about-hobby .about-hobby-img img:first-child {
+  position: absolute;
+  bottom: 70px;
+  left: 70px;
 }
 
 #contact-me {

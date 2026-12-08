@@ -3,7 +3,7 @@
 @media screen and (min-width: 300px) and (max-width: 1024px) {
  
    h2 {
-      text-align: center;
+      text-align: left;
    }
 
    #nav {
@@ -11,17 +11,35 @@
          padding: var.$space-s 0;
       }
       .nav-links {
-         grid-template-columns: 1fr;
-         justify-items: center;
+         position: relative;
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
          .nav-logo {
             max-width: 150px;
-            margin-bottom: var.$space-s;
+         }
+         .hamburger-btn {
+            display: flex;
+            background-color: transparent;
+            border: 1px solid var.$text-color1;
+            border-radius: var.$corner-m;
+            padding: 10px;
+            font-size: 1.5rem;
+            color: var.$text-color1;
+            cursor: pointer;
+            .hamburger-close {
+               display: none;
+            }
          }
          .nav-btn {
-            justify-content: center;
-            flex-direction: column;
-            .nav-link {
-               text-align: center;
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: var.$bg-color;
+            &.active {
+               display: block;
             }
          }
       }
@@ -46,17 +64,15 @@
 
    #skills {
       img {
-         max-width: 60px;
+         max-width: 34px;
+         margin: 10px;
       }
       .skills-container {
-         display: grid;
-         grid-template-columns: repeat(1, 1fr);
-         gap: 20px;
-         .skills-boxes {
-            min-height: 350px;
-         }
+         grid-template-columns: 1fr;
+         max-width: 100%;
          .skills-box {
-            grid-template-columns: repeat(3, 1fr);
+            display: flex;
+            flex-wrap: wrap;
          }
       }
    }

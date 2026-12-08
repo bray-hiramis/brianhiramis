@@ -26,6 +26,10 @@ h1, h2, h3, h4 {
    margin-bottom: var.$space-s
 }
 
+h2 {
+   text-align: center;
+}
+
 h1 {font-size: clamp(4rem, 2.73vw + 3.13rem, 6.4rem);}
 h2 {font-size: clamp(3rem, 1.36vw + 2.56rem, 4.2rem);}
 h3 {font-size: clamp(2rem, 0.45vw + 1.86rem, 2.4rem);}
