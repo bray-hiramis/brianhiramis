@@ -10,7 +10,7 @@ html {
   font-size: 10px;
   line-height: 1.6;
   scroll-behavior: smooth;
-  scroll-padding-top: 3.5rem;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -279,7 +279,7 @@ img {
   align-items: center;
 }
 #about-me .about-container .about-work .about-work-img img {
-  max-width: 60%;
+  max-width: 40%;
   border-radius: 50%;
 }
 #about-me .about-container .about-hobby {

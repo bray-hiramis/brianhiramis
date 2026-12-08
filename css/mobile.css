@@ -1,4 +1,11 @@
-@media screen and (min-width: 300px) and (max-width: 1024px) {
+@media screen and (max-width: 1024px) {
+  #header .hero-container .hero-middle img {
+    aspect-ratio: 1;
+    border-radius: 50%;
+    max-width: 350px;
+  }
+}
+@media screen and (min-width: 300px) and (max-width: 768px) {
   h2 {
     text-align: left;
   }
