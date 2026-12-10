@@ -140,11 +140,10 @@ img {
 #nav .nav-links .nav-btn {
   display: flex;
   justify-content: flex-end;
-  gap: 20px;
 }
 #nav .nav-links .nav-btn .nav-link {
-  font-size: 1.8rem;
-  padding: 15px 35px;
+  font-size: 1.5rem;
+  padding: 15px;
   font-weight: 500;
   border-bottom: 2px solid transparent;
 }
@@ -203,6 +202,9 @@ img {
   grid-template-columns: repeat(3, 1fr);
   grid-auto-rows: auto;
   justify-items: center;
+}
+#skills .skills-container .skills-box img {
+  cursor: default;
 }
 
 #featured-projects .projects-container {
@@ -297,14 +299,14 @@ img {
   gap: 10px;
 }
 #about-me .about-container .about-hobby .about-hobby-img img {
-  aspect-ratio: 1;
+  aspect-ratio: 1/1;
   overflow: hidden;
   border-radius: 50%;
   max-width: 35%;
 }
 #about-me .about-container .about-hobby .about-hobby-img img:first-child {
   position: absolute;
-  bottom: 70px;
+  top: 30px;
   left: 70px;
 }
 
