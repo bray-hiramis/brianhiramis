@@ -80,6 +80,7 @@ img {
   width: 100%;
   height: auto;
   background-color: #dde6ed;
+  z-index: 999;
 }
 
 .container {
@@ -257,8 +258,8 @@ img {
 }
 #featured-projects .projects-container .projects .project-box .project-img,
 #featured-projects .projects-container .projects .project-box .project-links {
-  grid-column: 1/2;
-  grid-row: 1/2;
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
 }
 
 #about-me .about-container {
@@ -299,7 +300,7 @@ img {
   gap: 10px;
 }
 #about-me .about-container .about-hobby .about-hobby-img img {
-  aspect-ratio: 1/1;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   border-radius: 50%;
   max-width: 35%;
@@ -325,6 +326,10 @@ img {
 }
 #contact-me .contact-container a:active {
   color: #9db2bf;
+}
+#contact-me .contact-container .coe ul li {
+  list-style: circle;
+  margin-left: 22px;
 }
 
 #footer .footer-container {
